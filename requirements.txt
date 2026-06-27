@@ -1,0 +1,15 @@
+streamlit 
+langchain 
+langchain-google-genai 
+langchain-community 
+faiss-cpu 
+pymupdf 
+python-docx 
+duckduckgo-search 
+python-dotenv 
+tiktoken 
+sentence-transformers
+langchain-core
+torchvision
+langsmith
+
