@@ -72,9 +72,6 @@ Built as part of a deliberate transition from ERP Functional Consulting into Dat
 ## 🏗️ Architecture
 
 ```
-## 🏗️ Architecture
-
-```
 User (Browser)
      │
      ▼
@@ -142,6 +139,7 @@ Streamlit UI (app.py)
           │  chunk → yield →    │
           │  st.write_stream()  │
           └─────────────────────┘
+
 ```
 
 ---
