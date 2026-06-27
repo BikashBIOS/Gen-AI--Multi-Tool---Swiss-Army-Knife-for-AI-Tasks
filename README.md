@@ -749,7 +749,6 @@ It's tempting to merge `stream_response()` and `stream_vision()` into one functi
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-BikashBIOS-black)](https://github.com/BikashBIOS)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bikash-ranjan-ojha-5b4953178-blue)](https://linkedin.com/in/bikash-ranjan-ojha-5b4953178)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-bikash--ranjan--ojha--5b4953178-blue)](https://linkedin.com/in/bikash-ranjan-ojha-5b4953178)
 
 
